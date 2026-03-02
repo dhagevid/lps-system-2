@@ -1,0 +1,266 @@
+[
+  {
+    "model": "CURVV",
+    "parent_part": "ASSY REINF A PILLER LH",
+    "child_part": "PTML543861608205-I",
+    "description": "SPACER COCKPIT MTG SIDE LH"
+  },
+  {
+    "model": "CURVV",
+    "parent_part": "ASSY REINF A PILLER RH",
+    "child_part": "PTML543861608206-I",
+    "description": "SPACER COCKPIT MTG SIDE RH"
+  },
+  {
+    "model": "CURVV",
+    "parent_part": "ASSY REINF A PILLER LH",
+    "child_part": "PTML543863208246-I",
+    "description": "HINGE REINFORCEMENT A-PILLAR TOP LH"
+  },
+  {
+    "model": "CURVV",
+    "parent_part": "ASSY REINF A PILLER RH",
+    "child_part": "PTML543863218221-I",
+    "description": "HINGE REINFORCEMENT A-PILLAR TOP RH"
+  },
+  {
+    "model": "CURVV",
+    "parent_part": "ASSY REINF A PILLER LH",
+    "child_part": "PTML543863218217-I",
+    "description": "REINFORCEMENT GUSSET LH"
+  },
+  {
+    "model": "CURVV",
+    "parent_part": "ASSY REINF A PILLER RH",
+    "child_part": "PTML543863218218-I",
+    "description": "REINFORCEMENT GUSSET RH"
+  },
+  {
+    "model": "CURVV",
+    "parent_part": "ASSY REINF A PILLER LH",
+    "child_part": "PTML543863218207-I",
+    "description": "REINFORCEMENT JACKING POINT LH"
+  },
+  {
+    "model": "CURVV",
+    "parent_part": "ASSY REINF A PILLER RH",
+    "child_part": "PTML543863218208-I",
+    "description": "REINFORCEMENT JACKING POINT RH"
+  },
+  {
+    "model": "CURVV",
+    "parent_part": "ASSY REINF A PILLER RH",
+    "child_part": "PTML543863218219-I",
+    "description": "REINFORCEMENT GUSSET RH"
+  },
+  {
+    "model": "CURVV",
+    "parent_part": "ASSY REINF A PILLER RH",
+    "child_part": "PTML543863218220-I",
+    "description": "REINFORCEMENT GUSSET RH"
+  },
+  {
+    "model": "CURVV",
+    "parent_part": "LONG MBR ASSY WITH CROSS MBR_LH",
+    "child_part": "PTML547261808202-I",
+    "description": "BRACKET REAR BRAKE HOSE ASSY MTG LH"
+  },
+  {
+    "model": "CURVV",
+    "parent_part": "LONG MBR ASSY WITH CROSS MBR_RH",
+    "child_part": "PTML547261808203-I",
+    "description": "BRACKET REAR BRAKE HOSE ASSY MTG RH"
+  },
+  {
+    "model": "CURVV",
+    "parent_part": "LONG MBR ASSY WITH CROSS MBR_LH",
+    "child_part": "PTML542261103301-I",
+    "description": "REINF CONNECTING TUBE BOTTOM LH"
+  },
+  {
+    "model": "CURVV",
+    "parent_part": "LONG MBR ASSY WITH CROSS MBR_RH",
+    "child_part": "PTML542261103302-I",
+    "description": "REINF CONNECTING TUBE BOTTOM RH"
+  },
+  {
+    "model": "CURVV",
+    "parent_part": "LONG MBR ASSY WITH CROSS MBR_RH",
+    "child_part": "PTML544261108237-I",
+    "description": "BRACKET WHEEL SPEED SENSOR MTG REAR LH"
+  },
+  {
+    "model": "CURVV",
+    "parent_part": "LONG MBR ASSY WITH CROSS MBR_LH",
+    "child_part": "PTML544261108237-I",
+    "description": "BRACKET WHEEL SPEED SENSOR MTG REAR LH"
+  },
+  {
+    "model": "CURVV",
+    "parent_part": "LONG MBR ASSY WITH CROSS MBR_LH",
+    "child_part": "PTML547161808238-I",
+    "description": "BRACKET FUEL PIPE MTG"
+  },
+  {
+    "model": "CURVV",
+    "parent_part": "LONG MBR ASSY WITH CROSS MBR_LH",
+    "child_part": "PTML547161808213-I",
+    "description": "REINFORCEMENT"
+  },
+  {
+    "model": "CURVV",
+    "parent_part": "LONG MBR ASSY WITH CROSS MBR_RH",
+    "child_part": "PTML547161808214-I",
+    "description": "PNL RR LONGI INR SWW SUPPORT RH"
+  },
+  {
+    "model": "CURVV",
+    "parent_part": "LONG MBR ASSY WITH CROSS MBR_RH",
+    "child_part": "PTML547161808215-I",
+    "description": "REINFORCEMENT FLOOR"
+  },
+  {
+    "model": "CURVV",
+    "parent_part": "LONG MBR ASSY WITH CROSS MBR_LH",
+    "child_part": "PTML543861108236-I",
+    "description": "REINFORCEMENT LONGITUDINAL CENTER LH"
+  },
+  {
+    "model": "CURVV",
+    "parent_part": "LONG MBR ASSY WITH CROSS MBR_RH",
+    "child_part": "PTML543861108237-I",
+    "description": "REINFORCEMENT LONGITUDINAL CENTER RH"
+  },
+  {
+    "model": "CURVV",
+    "parent_part": "LONG MBR ASSY WITH CROSS MBR_LH",
+    "child_part": "PTML543861108238-I",
+    "description": "BRACKET LH"
+  },
+  {
+    "model": "CURVV",
+    "parent_part": "LONG MBR ASSY WITH CROSS MBR_RH",
+    "child_part": "PTML543861108239-I",
+    "description": "BRACKET RH"
+  },
+  {
+    "model": "CURVV",
+    "parent_part": "LONG MBR ASSY WITH CROSS MBR_LH",
+    "child_part": "PTML547161108227-I",
+    "description": "CUP REAR SUSPENSION SPRING MTG"
+  },
+  {
+    "model": "CURVV",
+    "parent_part": "LONG MBR ASSY WITH CROSS MBR_RH",
+    "child_part": "PTML547161108228-I",
+    "description": "CUP REAR SUSPENSION SPRING MTG"
+  },
+  {
+    "model": "CURVV",
+    "parent_part": "LONG MBR ASSY WITH CROSS MBR_LH",
+    "child_part": "PTML547161108229-I",
+    "description": "REINF BKT LONGITUDINAL MEMBER REAR LH"
+  },
+  {
+    "model": "CURVV",
+    "parent_part": "LONG MBR ASSY WITH CROSS MBR_RH",
+    "child_part": "PTML547161108230-I",
+    "description": "REINF BK  LONGITUDINAL MEMBER REAR RH"
+  },
+  {
+    "model": "CURVV",
+    "parent_part": "LONG MBR ASSY WITH CROSS MBR_LH",
+    "child_part": "PTML543861108240-I",
+    "description": "GUSSET LH"
+  },
+  {
+    "model": "CURVV",
+    "parent_part": "LONG MBR ASSY WITH CROSS MBR_RH",
+    "child_part": "PTML543861108241-I",
+    "description": "GUSSET RH"
+  },
+  {
+    "model": "CURVV",
+    "parent_part": "LONG MBR ASSY WITH CROSS MBR_LH",
+    "child_part": "PTML542261208216-I",
+    "description": "CROSS MBR REAR FLOOR RR LH"
+  },
+  {
+    "model": "CURVV",
+    "parent_part": "LONG MBR ASSY WITH CROSS MBR_RH",
+    "child_part": "PTML542261208217-I",
+    "description": "CROSS MBR REAR FLOOR RR RH"
+  },
+  {
+    "model": "CURVV",
+    "parent_part": "LONG MBR ASSY WITH CROSS MBR_LH",
+    "child_part": "PTML543861103305-I",
+    "description": "REINFORCEMENT PIVOT MTG BRACKET LH"
+  },
+  {
+    "model": "CURVV",
+    "parent_part": "LONG MBR ASSY WITH CROSS MBR_RH",
+    "child_part": "PTML543861103306-I",
+    "description": "REINFORCEMENT PIVOT MTG BRACKET RH"
+  },
+  {
+    "model": "CURVV",
+    "parent_part": "LONG MBR ASSY WITH CROSS MBR_LH",
+    "child_part": "PTML543861103309-I",
+    "description": "LONGITUDINAL EXTENSION LH"
+  },
+  {
+    "model": "CURVV",
+    "parent_part": "LONG MBR ASSY WITH CROSS MBR_RH",
+    "child_part": "PTML543861103310-I",
+    "description": "LONGITUDINAL EXTENSION RH"
+  },
+  {
+    "model": "CURVV",
+    "parent_part": "LONG MBR ASSY WITH CROSS MBR_LH",
+    "child_part": "PTML543861108203-I",
+    "description": "DIAPHARM PIVOT MTG REAR LH"
+  },
+  {
+    "model": "CURVV",
+    "parent_part": "LONG MBR ASSY WITH CROSS MBR_RH",
+    "child_part": "PTML543861108204-I",
+    "description": "DIAPHARM PIVOT MTG REAR RH"
+  },
+  {
+    "model": "CURVV",
+    "parent_part": "LONG MBR ASSY WITH CROSS MBR_LH",
+    "child_part": "PTML543861103301-I",
+    "description": "REINFORCEMENT BRACKET LH"
+  },
+  {
+    "model": "CURVV",
+    "parent_part": "LONG MBR ASSY WITH CROSS MBR_RH",
+    "child_part": "PTML543861103302-I",
+    "description": "REINFORCEMENT BRACKET RH"
+  },
+  {
+    "model": "CURVV",
+    "parent_part": "LONG MBR ASSY WITH CROSS MBR_RH",
+    "child_part": "PTML542142803300-I",
+    "description": "WSS BRACKET ON REAR LONGITUDINAL MEMBER"
+  },
+  {
+    "model": "CURVV",
+    "parent_part": "LONG MBR ASSY WITH CROSS MBR_LH",
+    "child_part": "PTML542142803300-I",
+    "description": "WSS BRACKET ON REAR LONGITUDINAL MEMBER"
+  },
+  {
+    "model": "CURVV",
+    "parent_part": "LONG MBR ASSY WITH CROSS MBR_RH",
+    "child_part": "PTML287161308258-I",
+    "description": "REINF EXHAUST MTG REAR LONGITUDINAL"
+  },
+  {
+    "model": "CURVV",
+    "parent_part": "LONG MBR ASSY WITH CROSS MBR_RH",
+    "child_part": "PTML287461308219-I",
+    "description": "REINF EXH MTG LONG MBR RH REAR SIDE"
+  }
+]
